@@ -1,0 +1,13 @@
+jobmatch-env/
+venv/
+dataset/
+transformed_src/
+nltk_data/
+nltk_data_tfidf/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+.DS_Store
